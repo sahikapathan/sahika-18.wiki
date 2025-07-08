@@ -1,8 +1,17 @@
 1. go to the github.
+
+
 2.create new repository "CodeQL".
+
+
 3.click on create new file.
+
+
 4.and add file named as ".github/workflows/codeql_analysis.yml and add this code
+
 CODE:
+
+
 name: "CodeQL"
 
 on:
@@ -44,8 +53,14 @@ jobs:
     - name: Perform CodeQL Analysis
       uses: github/codeql-action/analyze@v3
 
+
+
 5.add new file "crypto_script.py" and add code
+
+
 CODE:
+
+
 from cryptography.fernet import Fernet
 
 # Generate and save a key
@@ -82,11 +97,20 @@ if __name__ == "__main__":
     print(f"Decrypted: {decrypted}")
 
 6.go to the settings and click Advanced security.
+
+
+
+
 7.we find optins like codeQL analysis,we find "setup" click on this and select "Advanced".
+
+
 8.next there are two options in protection rules,security alert and severity level ,click on this and there are many options select "Any", and another option is standard alert severity level,click on this and there are many options and select "Any".
 
+
 9.go to the code and add file "flawed.py" and add code
+
 CODE:
+
 from Crypto.Cipher import AES
 import hashlib
 
@@ -125,4 +149,7 @@ if __name__ == "__main__":
     print("Decrypted:", decrypted)
 
 10.go to the security, we find a security option ,click on this we fing s code scanning1 ,click on this .
+
+
+
 11. we find 1 open / 1 close option, and two option,click 1st option and  click "Dismiss alert" .
